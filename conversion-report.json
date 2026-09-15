@@ -1,0 +1,889 @@
+{
+  "source": "https://wiki.thelab.ms",
+  "pages_converted": 107,
+  "attachments_copied": 119,
+  "transformations": {
+    "pages_recovered_from_raw": 2,
+    "page_links_rewritten": 129,
+    "heading_anchors_converted": 404,
+    "attachment_links_rewritten": 162
+  },
+  "validation": "All generated local page, section and attachment links resolve.",
+  "page_mapping": {
+    "pages/3dp.md": "3dp.md",
+    "pages/advert.md": "advert.md",
+    "pages/basics.md": "basics.md",
+    "pages/board.md": "board.md",
+    "pages/board-minutes.md": "board-minutes.md",
+    "pages/board-minutes-01-2024.md": "board-minutes-01-2024.md",
+    "pages/board-minutes-01-2025.md": "board-minutes-01-2025.md",
+    "pages/board-minutes-02-2025.md": "board-minutes-02-2025.md",
+    "pages/board-minutes-03-2024.md": "board-minutes-03-2024.md",
+    "pages/board-minutes-03-2025.md": "board-minutes-03-2025.md",
+    "pages/board-minutes-04-2025.md": "board-minutes-04-2025.md",
+    "pages/board-minutes-04-2026.md": "board-minutes-04-2026.md",
+    "pages/board-minutes-05-2024.md": "board-minutes-05-2024.md",
+    "pages/board-minutes-05-2025.md": "board-minutes-05-2025.md",
+    "pages/board-minutes-06-2025.md": "board-minutes-06-2025.md",
+    "pages/board-minutes-07-2023.md": "board-minutes-07-2023.md",
+    "pages/board-minutes-07-2024.md": "board-minutes-07-2024.md",
+    "pages/board-minutes-07-2025.md": "board-minutes-07-2025.md",
+    "pages/board-minutes-08-2023.md": "board-minutes-08-2023.md",
+    "pages/board-minutes-08-2024.md": "board-minutes-08-2024.md",
+    "pages/board-minutes-08-2025.md": "board-minutes-08-2025.md",
+    "pages/board-minutes-08-2026.md": "board-minutes-08-2026.md",
+    "pages/board-minutes-10-2024.md": "board-minutes-10-2024.md",
+    "pages/board-minutes-11-2023.md": "board-minutes-11-2023.md",
+    "pages/board-minutes-11-2024.md": "board-minutes-11-2024.md",
+    "pages/board-minutes-11-2025.md": "board-minutes-11-2025.md",
+    "pages/board-minutes-12-2024.md": "board-minutes-12-2024.md",
+    "pages/bylaws.md": "bylaws.md",
+    "pages/calendar.md": "calendar.md",
+    "pages/checklist-bambu-quick-start.md": "checklist-bambu-quick-start.md",
+    "pages/checklist-cnc-startup.md": "checklist-cnc-startup.md",
+    "pages/checklist-resin.md": "checklist-resin.md",
+    "pages/checklist-shapeokoinitnotes.md": "checklist-shapeokoinitnotes.md",
+    "pages/checklist-trogdor.md": "checklist-trogdor.md",
+    "pages/cnc.md": "cnc.md",
+    "pages/cosplay.md": "cosplay.md",
+    "pages/design-machining-software.md": "design-machining-software.md",
+    "pages/design-software.md": "design-software.md",
+    "pages/donate.md": "donate.md",
+    "pages/dyesub.md": "dyesub.md",
+    "pages/elections.md": "elections.md",
+    "pages/epics.md": "epics.md",
+    "pages/glowforge-basic-instructions.md": "glowforge-basic-instructions.md",
+    "pages/history.md": "history.md",
+    "pages/iqhq.md": "iqhq.md",
+    "pages/join.md": "join.md",
+    "pages/kb.md": "kb.md",
+    "pages/laser.md": "laser.md",
+    "pages/laser-material-library.md": "laser-material-library.md",
+    "pages/laser-prestart-instructions.md": "laser-prestart-instructions.md",
+    "pages/lightburn-basic-instructions.md": "lightburn-basic-instructions.md",
+    "pages/links.md": "links.md",
+    "pages/machining-software.md": "machining-software.md",
+    "pages/mechatronics.md": "mechatronics.md",
+    "pages/member-minutes-01-2023.md": "member-minutes-01-2023.md",
+    "pages/member-minutes-01-2024.md": "member-minutes-01-2024.md",
+    "pages/member-minutes-02-2025.md": "member-minutes-02-2025.md",
+    "pages/member-minutes-03-2024.md": "member-minutes-03-2024.md",
+    "pages/member-minutes-03-2025.md": "member-minutes-03-2025.md",
+    "pages/member-minutes-04-2025.md": "member-minutes-04-2025.md",
+    "pages/member-minutes-05-2024.md": "member-minutes-05-2024.md",
+    "pages/member-minutes-05-2025.md": "member-minutes-05-2025.md",
+    "pages/member-minutes-06-2023.md": "member-minutes-06-2023.md",
+    "pages/member-minutes-06-2024.md": "member-minutes-06-2024.md",
+    "pages/member-minutes-06-2025.md": "member-minutes-06-2025.md",
+    "pages/member-minutes-07-2023.md": "member-minutes-07-2023.md",
+    "pages/member-minutes-07-2024.md": "member-minutes-07-2024.md",
+    "pages/member-minutes-07-2025.md": "member-minutes-07-2025.md",
+    "pages/member-minutes-08-2023.md": "member-minutes-08-2023.md",
+    "pages/member-minutes-08-2024.md": "member-minutes-08-2024.md",
+    "pages/member-minutes-08-2025.md": "member-minutes-08-2025.md",
+    "pages/member-minutes-09-2023.md": "member-minutes-09-2023.md",
+    "pages/member-minutes-10-2024.md": "member-minutes-10-2024.md",
+    "pages/member-minutes-11-2023.md": "member-minutes-11-2023.md",
+    "pages/member-minutes-11-2024.md": "member-minutes-11-2024.md",
+    "pages/member-minutes-12-2024.md": "member-minutes-12-2024.md",
+    "pages/minutes.md": "minutes.md",
+    "pages/minutes-01-07-2025.md": "minutes-01-07-2025.md",
+    "pages/ntag.md": "ntag.md",
+    "pages/playground-minutes.md": "playground-minutes.md",
+    "pages/playground-minutes-board-2023-08.md": "playground-minutes-board-2023-08.md",
+    "pages/playground-minutes-member-2023-06.md": "playground-minutes-member-2023-06.md",
+    "pages/playground-minutes-member-2023-07.md": "playground-minutes-member-2023-07.md",
+    "pages/playground-minutes-member-2023-08.md": "playground-minutes-member-2023-08.md",
+    "pages/playground-playground.md": "playground-playground.md",
+    "pages/resin.md": "resin.md",
+    "pages/rules.md": "rules.md",
+    "pages/sidebar.md": "_Sidebar.md",
+    "pages/signups.md": "signups.md",
+    "pages/start.md": "Home.md",
+    "pages/stitchlab.md": "stitchlab.md",
+    "pages/vidz.md": "vidz.md",
+    "pages/vinyl.md": "vinyl.md",
+    "pages/wiki-dokuwiki.md": "wiki-dokuwiki.md",
+    "pages/wiki-syntax.md": "wiki-syntax.md",
+    "pages/wiki-welcome.md": "wiki-welcome.md",
+    "pages/woodshop.md": "woodshop.md",
+    "pages/woodshop-bandsaw.md": "woodshop-bandsaw.md",
+    "pages/woodshop-dustcollection.md": "woodshop-dustcollection.md",
+    "pages/woodshop-jointer.md": "woodshop-jointer.md",
+    "pages/woodshop-mitresaw.md": "woodshop-mitresaw.md",
+    "pages/woodshop-planer.md": "woodshop-planer.md",
+    "pages/woodshop-pressurepots.md": "woodshop-pressurepots.md",
+    "pages/woodshop-routertable.md": "woodshop-routertable.md",
+    "pages/woodshop-sander.md": "woodshop-sander.md",
+    "pages/woodshop-scrollsaw.md": "woodshop-scrollsaw.md",
+    "pages/woodshop-tablesaw.md": "woodshop-tablesaw.md"
+  },
+  "source_links_needing_review": [
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_01_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_09_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_09_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_10_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_10_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_11_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_12_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_12_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_01_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_01_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_02_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_02_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_03_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_03_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_04_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_05_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_05_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_06_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_06_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_07_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_07_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_08_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_09_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_09_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_10_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_10_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_11_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_11_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/board_minutes_12_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/member_minutes_12_2026"
+    },
+    {
+      "page": "playground-minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/playground:minutes:board:start"
+    },
+    {
+      "page": "playground-minutes",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/playground:minutes:member:start"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-media",
+      "target": "https://wiki.thelab.ms/_media/stitchlab:juki_tl2010q_user_manual.pdf"
+    },
+    {
+      "page": "wiki-dokuwiki",
+      "kind": "missing-page-or-source-link",
+      "target": "/wiki/dokuwiki-128.png "
+    },
+    {
+      "page": "wiki-syntax",
+      "kind": "missing-page-or-source-link",
+      "target": "pagename"
+    },
+    {
+      "page": "wiki-syntax",
+      "kind": "missing-page-or-source-link",
+      "target": "/some/namespaces"
+    },
+    {
+      "page": "wiki-syntax",
+      "kind": "missing-page-or-source-link",
+      "target": "nonexisting"
+    },
+    {
+      "page": "wiki-welcome",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/doku.php?do=admin&page=config"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:drillpress"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:lathe"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:handdrills"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:handsander"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:handrouter"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:handmultitool"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:handdremel"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:handgrinder"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page-or-source-link",
+      "target": "https://wiki.thelab.ms/woodshop:bradnailer"
+    }
+  ],
+  "original_export_errors": [
+    {
+      "stage": "media",
+      "id": "laser:thunder_100_watt_power-speed.pdf",
+      "error": "HTTP 404: https://wiki.thelab.ms/_media/laser%3Athunder_100_watt_power-speed.pdf"
+    },
+    {
+      "stage": "media",
+      "id": "stitchlab:juki_tl2010q_user_manual.pdf",
+      "error": "HTTP 404: https://wiki.thelab.ms/_media/stitchlab%3Ajuki_tl2010q_user_manual.pdf"
+    },
+    {
+      "stage": "media",
+      "id": "screenshot_2025-08-19_at_8.35.49 pm.png",
+      "error": "HTTP 404: https://wiki.thelab.ms/_media/screenshot_2025-08-19_at_8.35.49%E2%80%AFpm.png"
+    }
+  ],
+  "original_export_warnings_including_history": [
+    {
+      "page": "3dp",
+      "kind": "missing-page",
+      "target": "checklist:fdm"
+    },
+    {
+      "page": "board_minutes_08_2026",
+      "kind": "table-spans-expanded"
+    },
+    {
+      "page": "calendar",
+      "kind": "missing-media",
+      "target": "screenshot_2025-08-19_at_8.35.49 pm.png"
+    },
+    {
+      "page": "donate",
+      "kind": "external-image-linked",
+      "url": "https://www.paypal.com/en_US/i/scr/pixel.gif"
+    },
+    {
+      "page": "dyesub",
+      "kind": "missing-page",
+      "target": "https:www.paypal.com_donate"
+    },
+    {
+      "page": "laser_material_library",
+      "kind": "table-spans-expanded"
+    },
+    {
+      "page": "laser_material_library",
+      "kind": "missing-media",
+      "target": "laser:thunder_100_watt_power-speed.pdf"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_01_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_09_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_09_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_10_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_10_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_11_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_12_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_12_2025"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_01_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_01_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_02_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_02_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_03_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_03_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_04_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_05_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_05_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_06_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_06_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_07_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_07_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_08_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_09_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_09_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_10_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_10_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_11_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_11_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_12_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes_12_2026"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "member_minutes"
+    },
+    {
+      "page": "minutes",
+      "kind": "missing-page",
+      "target": "board_minutes_06_2024"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "infra"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "leadership"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "areacoordinators"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "workshops"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "areahosts"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "bods"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "lathes"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "longarm"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "sewing"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "shapeoko"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "trogdor"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "calcifier"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "electronics"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "care"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "wikiing"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "do-ocracy"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "vision"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "calcifer"
+    },
+    {
+      "page": "sidebar",
+      "kind": "missing-page",
+      "target": "woodturning"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-media",
+      "target": "stitchlab:juki_tl2010q_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/pdf-icon.png"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:brother_se400_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:babylock_ellure_esl_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:juki_tl2010q_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:brother_nouvelle_1500s_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:b-line_quilting_frame_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:singer_er10_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:singer_14u_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:sears_kenmore_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:yarn_winder_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:twister_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "missing-page",
+      "target": "stitchlab:pdfs:janome_magnolia_7330_user_manual.pdf"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/brother_se400.jpg"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/babylock_ellure_esl.png"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/juki_tl2010q.jpg"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/brother_nouvelle_1500s.jpg"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/b-line_quilting_frame.png"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/singer_er10.jpg"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/singer_1_4u64a.png"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/sears_kenmore.png"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/yarn_winder.jpg"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/twister.jpg"
+    },
+    {
+      "page": "stitchlab",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/stitchlab/janome_magnolia_7330.jpg"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:drillpress"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:lathe"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:handdrills"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:handsander"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:handrouter"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:handmultitool"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:handdremel"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:handgrinder"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:bradnailer"
+    },
+    {
+      "page": "woodshop",
+      "kind": "missing-page",
+      "target": "woodshop:powertools"
+    },
+    {
+      "page": "checklist:trogdor",
+      "kind": "missing-page",
+      "target": "checklist:laser_material_library"
+    },
+    {
+      "page": "playground:minutes",
+      "kind": "missing-page",
+      "target": "playground:minutes:board:start"
+    },
+    {
+      "page": "playground:minutes",
+      "kind": "missing-page",
+      "target": "playground:minutes:member:start"
+    },
+    {
+      "page": "playground:minutes",
+      "kind": "missing-page",
+      "target": "playground:minutes:board:2023_07"
+    },
+    {
+      "page": "wiki:dokuwiki",
+      "kind": "missing-page",
+      "target": "cdn-cgi:l:email-protection"
+    },
+    {
+      "page": "wiki:syntax",
+      "kind": "embed-converted-to-link"
+    },
+    {
+      "page": "wiki:syntax",
+      "kind": "missing-page",
+      "target": "cdn-cgi:l:email-protection"
+    },
+    {
+      "page": "wiki:syntax",
+      "kind": "missing-page",
+      "target": "wiki:pagename"
+    },
+    {
+      "page": "wiki:syntax",
+      "kind": "missing-page",
+      "target": "some:namespaces"
+    },
+    {
+      "page": "wiki:syntax",
+      "kind": "missing-page",
+      "target": "wiki:nonexisting"
+    },
+    {
+      "page": "wiki:syntax",
+      "kind": "external-image-linked",
+      "url": "https://wiki.thelab.ms/lib/exe/fetch.php?w=200&h=50&tok=ecaf2e&media=https%3A%2F%2Fwww.php.net%2Fimages%2Fphp.gif"
+    }
+  ]
+}

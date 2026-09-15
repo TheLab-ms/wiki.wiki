@@ -1,0 +1,4 @@
+# Preserve attachment bytes and avoid treating PDF internals as text diffs.
+media/** binary
+# Two trailing spaces are intentional Markdown line breaks.
+*.md whitespace=-blank-at-eol
