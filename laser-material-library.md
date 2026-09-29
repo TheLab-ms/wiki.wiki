@@ -57,6 +57,7 @@ Possible Examples only, these have not been verified:
 | Material     | Speed (mm/sec) | Min Power % | Max Power % |
 | Cardboard    | 80             | 15%         | 20%         |
 | Plywood 1/4” | 10             | 60%         | 65%         |
+| Leather 8oz  | 20             | 60%         | 60%         |
 
 ------------------------------------------------------------------------
 
