@@ -46,9 +46,9 @@ Current collection of standalone power tools available in TheLab woodshop. More 
 
 - [Scroll Saw](woodshop-scrollsaw "woodshop:scrollsaw")\] - Wen Model 3920 16”
 
-- [Sanding Machine](woodshop-sander "woodshop:sander") - Delta Shopmaster SA 180: 1“ Belt, 8” Disk Sander
+- [Delta Sanding Machine](woodshop-sander "woodshop:sander") - Delta Shopmaster SA 180: 1“ Belt, 8” Disk Sander
 
-- [Sanding Machine](woodshop-sander "woodshop:sander") - ??
+- [Ryobi Sanding Machine](woodshop-ryobi-sander "woodshop:Ryobi sander") - Ryobi BDS460: 4"x36" Belt, 5" Disk Sander
 
 - [Wood Lathe](https://wiki.thelab.ms/woodshop:lathe "woodshop:lathe") - Nova Comet II Midi Lathe
 
