@@ -6,6 +6,7 @@
 
 ### Dust Collection
 
+
 It's very important to connect the 2.5“ dust collection adpater/hose to the router table when in use. Using the collector will help reduce the amount of saw dust that escapes. The dust collection is not great and hopefully we can improve upon it in the future. Every little bit helps.
 
 **NOTE:** It's important to start the big red Bauer dust collector before starting the router table, due to power draw. The saw can plug into the same extension cord as the Bauer unit.
