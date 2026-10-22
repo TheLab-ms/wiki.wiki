@@ -6,13 +6,21 @@
 
 ### Dust Collection
 
-It's very important to connect the 4“ dust collection hose to the band saw when using. Using the collector will help reduce the amount of saw dust that escapes. The dust collection is not great and hopefully we can improve upon it in the future. Every little bit helps.
+The bandsaw has a couple of 3d printed attachments to help reduce the amount of dust produced during cutting.
+One is a device attached under the table via magnets to help collect under the table debris. The other attaches to the saws main dust port. The under the tables 2" hose attaches to the main port via a 2" to 4" adapter which then attaches to the large Bauer dust collection 4" hose.
+
+The under the table dust collection adapter
+
+[[/media/images/bandsaw_undertable_dust_port.png|width="100"|Bandsaw under table collector]]
+
+The dust port with the 2" to 4” quick connect adapter
+
+[[/media/images/bandsaw_2_to_4_adapter.png|width="100"|Bandsaw 2" to 4" adapter]]
+
+It's very important to connect the 4“ dust collection hose to the band saw when using. Using the collector will help reduce the amount of saw dust that escapes. 
+
 
 **NOTE:** It's important to start the big red Bauer dust collector before starting the band saw, due to power draw. The saw can plug into the same extension cord as the Bauer unit.
-
-The dust port with the 4” quick connect
-
-[![](media/d14f5a9f75d12af2be7ef3730e7d16495f7d7e21909dbb9a28520ad137e7e11d/bandsaw_collector_port.png)](media/d14f5a9f75d12af2be7ef3730e7d16495f7d7e21909dbb9a28520ad137e7e11d/bandsaw_collector_port.png "woodshop:bandsaw_collector_port.png")
 
 <a name="miscl_bandsaw_related_videos"></a>
 
