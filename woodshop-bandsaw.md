@@ -13,7 +13,7 @@ The under the table dust collection adapter
 
 [[/media/images/bandsaw_undertable_dust_port.png|width="100"|Bandsaw under table collector]]
 
-The undertable 
+The under-table adapter is attached via several strong magnets. It can be carefully removed to allow thorough cleaning when completing your cut. It does not need to be removed for access to the lower wheel compartment. When replacing please ensure a snug fit in the same alignment as seen in the photo for best operation.
 
 The dust port with the 2" to 4” quick connect adapter
 
