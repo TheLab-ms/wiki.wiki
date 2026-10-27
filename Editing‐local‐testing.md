@@ -1,8 +1,9 @@
 # A method for local testing and updating GitHub wiki pages
 
 
-These few steps that can be used to update a git hub wiki, in this case **TheLab.ms** wiki pages
-If you are familiar with git and git hub and are used to working with git repository's you will notice a
+These few steps that can be used to update a git hub wiki, in this case **TheLab.ms** wiki pages.
+
+If you are familiar with git and github and are used to working with git repository's you will notice a
 slight difference in work flow for this effort. One cannot create a **normal** git pull request for a wiki
 update, it was not designed that way.
 
@@ -20,7 +21,7 @@ The testing wiki is referred to as **https://github.com/your_github_id/wiki_test
 The basic steps
 * create a normal test repository with wiki enabled
 * clone the target wiki to your local machine. (you need not clone the containing repository)
-* add your test wiki (in your newly created repository) as a remote to the cloned git config
+* add your test wiki (which is a part of your newly created repository) as a remote to the cloned git config
 * make changes locally
 * push those changes to your test wiki
 * verify changes on your test wiki
@@ -28,20 +29,22 @@ The basic steps
 
 
 
-NOTE: It's not obvious but you do need to add “.wiki” to the containing repository name when cloning
+**NOTE:** It's not obvious but you do need to add “.wiki” to the containing repository name when cloning
 the wiki. It like its hidden.
 1. Create a test repository under your own account on GitHub
-   - For this exercise let's call the repository wiki_test_repo
-2. The repository access must be public in order for the wiki tab to be present
+   - For this exercise let's call the repository **_wiki_test_repo_**
+2. The your new repository access must be public in order for the wiki tab to be present
    - If you do not see the wiki tab on your newly created report you must change the repository visibility to public and enable the wiki setting in the
 repository settings page in order to get the wiki tab on the repository main page.
 3. Click on the Wiki tab.
    - **IMPORTANT** You must create a first basic dummy page
-     - click Create the first page and save the page. This initializes the hidden .wiki.git
+     - click **Create the first page** and save the page. This initializes the hidden .wiki.git
 repository on your test repository.
 4. Clone the original/real repository's “wiki” locally on your computer
-   - > “create and cd to a new local directory”
+   - On your local machine create a directory to contain the repository, change into it and clone the wiki repo you want to update.
 ```
+mkdir my_copy_of_wiki
+cd my_copy_of_wiki
 git clone https://github.com/TheLab-ms/wiki.wiki.git
 ```
 - When the clone finishes
@@ -49,9 +52,10 @@ git clone https://github.com/TheLab-ms/wiki.wiki.git
 cd wiki.wiki
 ```
    - You should see a bunch of wiki files, if not then the clone was not successful, make sure you've added the .wiki to the repository name.
-5. Add your newly created testing repository wiki as a new remote destination in the clone, for this example my remote name tag is mytest.
+5. Add your newly created testing repository wiki as a new remote destination in the clone, for this example my remote name tag is _**mytest**_.
    - Before running the remote add command, in the “wiki.wiki” directory look at the git config file content. Enter
-``` type .git\config
+```
+type .git\config
 ```
    - You should see:
 
@@ -75,7 +79,7 @@ merge = refs/heads/master
 ```
 git remote add mytest https://github.com/your_github_id/wiki_test_repo.wiki.git
 ```
-   - I'm working on a usb stick, so I do get this error, if you do just run the command as suggested
+  - I'm working on a usb stick, so I do get this error, if you do just run the command as suggested
 ```
 fatal: detected dubious ownership in repository at
 'F:/TheLabms/Lab_Github/wiki_test_repo/wiki.wiki'
@@ -109,12 +113,15 @@ fetch = +refs/heads/*:refs/remotes/origin/*
 [branch "master"]
 remote = origin
 merge = refs/heads/master
+```
+you should see the following was added
+```
 [remote "mytest"]
 url = https://github.com/your_github_id/wiki_test_repo.wiki.git
 fetch = +refs/heads/*:refs/remotes/mytest/*
 ```
 
-9. Force-push the original wiki data “master” branch into your new test repository wiki mytest (that's “dashdashforce” not a single dash, nor spaces between dash and force)
+9. Force-push the original wiki data “master” branch into your new test repository wiki_** mytest**_ (that's “dashdashforce” not a single dash, nor spaces between dash and force)
 ```
 git push --force mytest master
 ```
@@ -128,7 +135,7 @@ git push --force mytest master
 ```
 3. commit changes:
 ```
-> git commit -m “add my changes”
+git commit -m “add my changes”
 ```
 4. push to “your” github test repository for testing via its remote tag
 ```
