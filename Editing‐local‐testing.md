@@ -121,7 +121,7 @@ url = https://github.com/your_github_id/wiki_test_repo.wiki.git
 fetch = +refs/heads/*:refs/remotes/mytest/*
 ```
 
-9. Force-push the original wiki data “master” branch into your new test repository wiki_** mytest**_ (that's “dashdashforce” not a single dash, nor spaces between dash and force)
+9. Force-push the original wiki data “master” branch into your new test repository wiki _** mytest**_ (that's “dashdashforce” not a single dash, nor spaces between dash and force)
 ```
 git push --force mytest master
 ```
@@ -150,12 +150,17 @@ git push origin master
 15. You should now see your changes reflected in the “real” target wiki
 
 **NOTE – Adding images:**
+
 Adding/updating images is a peculiar animal. GitHub says you can just drag and drop via the
-wiki UI. However, the file is put out somewhere in GitHub land where you have no access to
+wiki UI.
+ However, the file is put out somewhere in GitHub land where you have no access to
 delete it. It takes GitHub system authority to do that.
+
 Its better to put images in a media/images directory, creating it if needed, then refer to them
 from within your docs.
-For instance for an image residing in/as media/images/ryobi.png you refer to it in your doc.md
+
+For instance after creating a media/images directory and copying in the file named ryobi.png you would have: **media/images/ryobi.png**.
+You would refer to it in your doc.md
 file as:
 ```
 [[/media/images/ryobi.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
@@ -163,4 +168,6 @@ file as:
 Positioning/centering/sizing is a bit tricky in this environment. So you will need to decide if
 the effort is really worth it.
 Once the the image has been added you stage and commit as you would any other file.
+
+
 Oct 27, 2026 Initial version
