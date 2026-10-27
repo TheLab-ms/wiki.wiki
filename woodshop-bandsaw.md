@@ -13,11 +13,13 @@ The under the table dust collection adapter
 
 [[/media/images/bandsaw_undertable_dust_port.png|width="100"|Bandsaw under table collector]]
 
+The undertable 
+
 The dust port with the 2" to 4” quick connect adapter
 
 [[/media/images/bandsaw_2_to_4_adapter.png|width="100"|Bandsaw 2" to 4" adapter]]
 
-It's very important to connect the 4“ dust collection hose to the band saw when using. Using the collector will help reduce the amount of saw dust that escapes. 
+It's very important to connect the 4“ dust collection hose to the band saw when using. Using the collector will help reduce the amount of saw dust that escapes and reduce the amount of cleanup effort. 
 
 
 **NOTE:** It's important to start the big red Bauer dust collector before starting the band saw, due to power draw. The saw can plug into the same extension cord as the Bauer unit.
