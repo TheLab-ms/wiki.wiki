@@ -149,3 +149,13 @@ This leg assembly has three locking positions on the leg located on the undersid
 - wipe off well and then spray on the Bostic GlideKote
 
 - let dry a few seconds and wipe off GlideKote
+
+
+#### Owners Manual
+[Laguna Table Saw](maintenance-lists/Laguna_Fusion_1_Ownersr_manual.pdf) AI generated sample maintenance suggestions
+
+
+#### Maintenance Log
+[Laguna Table Saw](maintenance-lists/Laguna_Fusion_F1_Maintenance_Checklist.pdf) AI generated sample maintenance suggestions
+
+

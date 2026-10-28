@@ -56,3 +56,7 @@ The sander has a single dust collection port that services both the belt and dis
 This shows the machine's 2” and Hercules adapters, circled in green, connected to the dust port.
 
 
+#### Maintenance Log
+[Ryobi Disk/Belt Sander](maintenance-lists/ryobi_bds460_disk_belt_sander_maintenance_log.pdf) AI generated sample maintenance suggestions
+
+

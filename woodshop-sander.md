@@ -37,3 +37,9 @@ This shows the machine to 2” hose adapter in green connected to the disk dust 
 This image shows the adapter connected to the belt dust port.
 
 [![](media/200bf353d050ef862b407dba914bd72ce600c49b035eca71ab2e1c5eebd99417/delta_dust_hose_belt_port.png)](media/200bf353d050ef862b407dba914bd72ce600c49b035eca71ab2e1c5eebd99417/delta_dust_hose_belt_port.png "woodshop:delta_dust_hose_belt_port.png")
+
+
+#### Maintenance Log
+[Delta Disk/Belt Sander](maintenance-lists/delta_sa180_belt_disk_maintenance_log.pdf) AI generated sample maintenance suggestions
+
+

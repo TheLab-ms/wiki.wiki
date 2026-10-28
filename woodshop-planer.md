@@ -43,3 +43,8 @@ Couple things:
 A good video but, please avoid making any machine adjustments suggested in the video without posting to the discord asking for help first.
 
 - <https://youtu.be/HgijFMEVVIQ?is=eZRNhXcCzbGsCo7w>
+
+#### Maintenance Log
+[Ridgid Planer](maintenance-lists/ridgid_tp13002_planer_maintenance_log.pdf) AI generated sample maintenance suggestions
+
+

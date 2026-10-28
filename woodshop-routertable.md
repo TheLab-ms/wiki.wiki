@@ -32,3 +32,8 @@ Various size inserts for the router table as well as the bit change tool are loc
 Just one video that speaks of router table use and safety. One is highly encourage to investigate other video tutorials before attempting your first use. Better than losing a finger or two.
 
 - Router Table Safety \| What to know before using your table: <https://www.youtube.com/watch?v=23IqfubRtTg>
+
+#### Maintenance Log
+[Bosch Router Table](maintenance-lists/bosch_ra1181_hercules_he041_router_table_maintenance_log.pdf) AI generated sample maintenance suggestions
+
+
