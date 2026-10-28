@@ -102,6 +102,7 @@ Adapters for belt/disk sander, jig/scroll saw, Jet disk, 1” belt sander
 
 [![](media/00f3f0fbddd1aeb2670a0bac07c85df974a00147c5b06a50ed05d8a18e9984ba/dust_hose_adapter.png)](media/00f3f0fbddd1aeb2670a0bac07c85df974a00147c5b06a50ed05d8a18e9984ba/dust_hose_adapter.png "woodshop:dust_hose_adapter.png")
 
+#### Maintenance Log
 
 [Bauer Dust Collector](maintenance-lists/bauer_24217eb_Dust_Collector_maintenance_log.pdf) AI generated sample maintenance suggestions
 

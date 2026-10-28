@@ -52,6 +52,7 @@ Is Your Table Saw Blade Dull? 5 Signs to Watch For: <https://www.youtube.com/sho
 
 This simple fix made my old blades cut like new!: <https://www.youtube.com/watch?v=xMVE8cXcoac>
 
+#### Maintenance Log
 
 [Bauer Band Saw](maintenance-lists/bauer_bandsaw_maintenance_checklist.pdf) AI generated sample maintenance suggestions
 

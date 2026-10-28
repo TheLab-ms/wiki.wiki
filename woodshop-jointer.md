@@ -15,6 +15,7 @@ The dust port with the 4” quick connect
 [![](media/d808b30158a0de435338f541a4d62d4ff10a5f5b33d20f89883178b87daebd7d/jointer_collector_port.png)](media/d808b30158a0de435338f541a4d62d4ff10a5f5b33d20f89883178b87daebd7d/jointer_collector_port.png "woodshop:jointer_collector_port.png")
 
 #### Maintenance Log
+
 [Ridgid jointer](maintenance-lists/ridgid_jp06101_jointer_maintenance_log.pdf) AI generated sample maintenance suggestions
 
 
