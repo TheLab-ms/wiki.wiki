@@ -33,3 +33,9 @@ gh repo clone https://github.com/TheLab-ms/wiki.wiki.git
 
 Edit the Markdown files in that clone, commit your changes, and push with Git.
 The sidebar and footer are `_Sidebar.md` and `_Footer.md`.
+
+
+## Testing Before Update
+To update and test the wiki in your own local repository before updating this main wiki see:
+
+[Local Update/Testing](Editing‐local‐testing) - Updating wiki files in your own private repository.
