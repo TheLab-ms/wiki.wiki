@@ -33,7 +33,7 @@ Flip cart in normal postion, planer on top.
 [[/media/images/flip_cart_planer.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
 
 Cart with Sander on top
-[[/media/images/ryobi_belt_sander_on_cart.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
+[[/media/images/ryobi_belt_disk_sander_on_cart.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
 
 To flip the cart top:
 * clear the top of anything that is not attached
