@@ -17,7 +17,7 @@ If one is going to use this machine one MUST connect a vacuum system to the mach
 
 #### The Machine
 This is the Ryobi model BSD460 Belt/Disk Sander
-[[/media/images/ryobi_belt_sander.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
+[[/media/images/ryobi_belt_disk_sander.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
 
 <!--  For testing centering
 <p align="left" width="100%">
@@ -33,7 +33,7 @@ Flip cart in normal postion, planer on top.
 [[/media/images/flip_cart_planer.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
 
 Cart with Sander on top
-[[/media/images/ryobi_belt_sander.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
+[[/media/images/ryobi_belt_sander._on_cart.png|width="100"|Ryobi BDS460 Belt/Disk Sander]]
 
 To flip the cart top:
 * clear the top of anything that is not attached
