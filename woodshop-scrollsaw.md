@@ -17,3 +17,8 @@ Using the large Bauer vacuum may result in a better dust reduction due to it's i
 This image shows the Hercules vacuum hose connected directly to the jigsaw. This hose fits somewhat more securely than does the Delta sander adapter, which will work if needed
 
 [![](media/e914072f7121f6553a02fbd58c1c50dc2ddb84b9fd97603c55985fd0d5e78cd8/wen_jigsaw_to_hercules.png)](media/e914072f7121f6553a02fbd58c1c50dc2ddb84b9fd97603c55985fd0d5e78cd8/wen_jigsaw_to_hercules.png "woodshop:wen_jigsaw_to_hercules.png")
+
+#### Maintenance Log
+[Wen Scroll Saw](maintenance-lists/wen_3920_scroll_saw_maintenance_log.pdf) AI generated sample maintenance suggestions
+
+
