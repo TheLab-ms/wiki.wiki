@@ -52,7 +52,8 @@ Current collection of standalone power tools available in TheLab woodshop. More 
 
 - [Wood Lathe](https://wiki.thelab.ms/woodshop:lathe "woodshop:lathe") - Nova Comet II Midi Lathe
 
-- [Pressure Pots](woodshop-pressurepots "woodshop:pressurepots")
+<!-- [Pressure Pots](woodshop-pressurepots "woodshop:pressurepots")  -->
+<!-- Pressure pots have been discontinued as of 2/2025  -->
 
 <a name="portable_power_tools"></a>
 
