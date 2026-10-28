@@ -38,4 +38,4 @@ The sidebar and footer are `_Sidebar.md` and `_Footer.md`.
 ## Testing Before Update
 To update and test the wiki in your own local repository before updating this main wiki see:
 
-[Local Update/Testing](Editing‐local‐testing) - Updating wiki files in your own private repository.
+[Local Update/Testing](Editing-local-testing) - Updating wiki files in your own private repository.
