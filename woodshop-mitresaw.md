@@ -25,6 +25,8 @@ The rear of the blade dust collector has been modified. The stock collection chu
 
 Thus prior to making these cuts it is imperative that one checks to make sure there is adequate clearance to avoid destroying the chute. If clearance is an issue the chute can be temporarily removed via the two red bolts holding the main chute to the adapter, one on either side.
 
+[[/media/images/mitresaw_dust_mod_bolt.png|width="100"|Shop Nation dust chute modification removal bolt]]
+
 The products notes about chute clearance: https://www.youtube.com/watch?v=OatnJMbVcy0&t=348s
 
 The product page:  https://shopnationstore.com/collections/bosch-dust-collection?filter.p.vendor=Bosch&sort_by=best-selling
