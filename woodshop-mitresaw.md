@@ -19,6 +19,8 @@ The dust port with the 4” quick connect
 #### Modifications
 The rear of the blade dust collector has been modified. The stock collection chute has been replaced with a slightly more efficient version from Shop Nation.
 
+[[/media/images/mitresaw_dust_mod_sn.png|width="100"|Shop Nation dust chute modification]]
+
 **NOTE: Unfortunately in order for this version of collector to be more efficient it must be closer to the blade than the stock version. The side effect of this is loss of clearance if one attempts to cut sharper miter angles or thicker objects. This can destroy the collection chute.**
 
 Thus prior to making these cuts it is imperative that one checks to make sure there is adequate clearance to avoid destroying the chute. If clearance is an issue the chute can be temporarily removed via the two red bolts holding the main chute to the adapter, one on either side.
