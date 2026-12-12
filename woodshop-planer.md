@@ -47,4 +47,16 @@ A good video but, please avoid making any machine adjustments suggested in the v
 #### Maintenance Log
 [Ridgid Planer](maintenance-lists/ridgid_tp13002_planer_maintenance_log.pdf) AI generated sample maintenance suggestions
 
+If you see the stock not being pulled through the planer as your used to or issues with burn marks, excessive snip that may be an indication the planer needs some servicing, as in cleaning the rollers, in/out feed tables or changing the blades.
 
+#### Blade changing HowTo
+- <https://youtu.be/0P2G8GNewd8?si=-D5_aGr-pXDhRWs7>
+
+#### Roller Cleaning HowTo
+- <https://youtu.be/WZrBkIyCQhA?si=8AKmsIaTRKqwGUUU>
+
+While your at it clean the in/out feed tables and follow up with waxing the tables. Might need to change the blades as well.
+Simple Green or the citrus based blade cleaner seems to be what to use. Just don't saturate the rubber rollers with any thing.
+
+Spray on cloth, wipe rollers/tables.
+Follow up with blade glide on the tables. ( not rollers)
